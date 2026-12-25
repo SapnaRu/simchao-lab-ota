@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 255,
-  "versionName": "0.5.3-lab13",
-  "fileName": "simchao-lab-0.5.3-lab13-b255.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab13-b255.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b255/simchao-lab-0.5.3-lab13-b255.apk",
-  "sizeBytes": 79207523,
-  "sha256": "19712bc50265e83c82139b035aadd62b4175566eca21f21258a2ae02a61c6ada",
+  "versionCode": 259,
+  "versionName": "0.5.3-lab17",
+  "fileName": "simchao-lab-0.5.3-lab17-b259.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab17-b259.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b259/simchao-lab-0.5.3-lab17-b259.apk",
+  "sizeBytes": 73182381,
+  "sha256": "972a890e33ff3624ee9b5b5c66d67c414fccd2400aeb53a1bd6189637228f79f",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "8 verified CPU/route/alloc/Mono-fields passes (load_mono, route_load, geo_cell, route_filter, route85coords, lot95fast, path101fast, alloc89_leaf), zero-frame leaf void_resolve & Mono CS, Mali-G610 idle shader compiler release & gl_present cleanup, fix requireloginbeforeload=1 offline modal",
-  "publishedAt": 1798205058
+  "notes": "P10 Waves 1-8: Clang18 switch jump-tables (1488), files/readcache/GLES+VK fixes, RELR+strip+symbol-order+cold-Oz+RECOMP_DENSITY+MEM*D+dead_flags (-27.9 MiB .so, -6 MB APK), AAudio gen/xrun self-tune, ADPF touch-boost, DRS opt-in, rounded corners & MediaHygiene, mouse/stylus/gamepad hardening, GameOverride/UI.package & ModCrashAdvisor.",
+  "publishedAt": 1798212486
 }
