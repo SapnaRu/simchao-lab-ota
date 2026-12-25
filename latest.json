@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 259,
-  "versionName": "0.5.3-lab17",
-  "fileName": "simchao-lab-0.5.3-lab17-b259.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab17-b259.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b259/simchao-lab-0.5.3-lab17-b259.apk",
-  "sizeBytes": 73182381,
-  "sha256": "972a890e33ff3624ee9b5b5c66d67c414fccd2400aeb53a1bd6189637228f79f",
+  "versionCode": 260,
+  "versionName": "0.5.3-lab18",
+  "fileName": "simchao-lab-0.5.3-lab18-b260.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab18-b260.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b260/simchao-lab-0.5.3-lab18-b260.apk",
+  "sizeBytes": 73952429,
+  "sha256": "db8c380af00505b0a723f5850ae1f1f6e3592f56caeebb31d0429350b6d72f73",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "P10 Waves 1-8: Clang18 switch jump-tables (1488), files/readcache/GLES+VK fixes, RELR+strip+symbol-order+cold-Oz+RECOMP_DENSITY+MEM*D+dead_flags (-27.9 MiB .so, -6 MB APK), AAudio gen/xrun self-tune, ADPF touch-boost, DRS opt-in, rounded corners & MediaHygiene, mouse/stylus/gamepad hardening, GameOverride/UI.package & ModCrashAdvisor.",
-  "publishedAt": 1798212486
+  "notes": "P11 Waves 1-5: приватность P2P/логов + hedging медленных пиров + авто-докачка Wi-Fi<->LTE; тач/Build-отмена/очередь; битово-точные A* Open-List + Mono MINT Leaf AOT/нативные фреймы + живой Full-PGO (hot). На Pixel 9 Pro (Тест042, 3x matched 16w): 13.50 -> 18.20-18.50 FPS (+35-37%), CPU 64.16 -> 46.69-48.48 мс, 0 xruns/крашей.",
+  "publishedAt": 1798221248
 }
