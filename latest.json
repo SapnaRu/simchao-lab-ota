@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 254,
-  "versionName": "0.5.3-lab12",
-  "fileName": "simchao-lab-0.5.3-lab12-b254.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab12-b254.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b254/simchao-lab-0.5.3-lab12-b254.apk",
+  "versionCode": 255,
+  "versionName": "0.5.3-lab13",
+  "fileName": "simchao-lab-0.5.3-lab13-b255.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab13-b255.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b255/simchao-lab-0.5.3-lab13-b255.apk",
   "sizeBytes": 79207523,
-  "sha256": "605f1929e12fa2865b97371857b5fd335350164d7ac5bdf4311724d871890f6a",
+  "sha256": "19712bc50265e83c82139b035aadd62b4175566eca21f21258a2ae02a61c6ada",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "GitHub CDN Lab OTA (with automatic Eva Range-resume fallback, live %/MB progress, System-tab check) + all #253 3x CPU optimizations, per-session perf_series rotation, offline modal fix",
-  "publishedAt": 1798201451
+  "notes": "8 verified CPU/route/alloc/Mono-fields passes (load_mono, route_load, geo_cell, route_filter, route85coords, lot95fast, path101fast, alloc89_leaf), zero-frame leaf void_resolve & Mono CS, Mali-G610 idle shader compiler release & gl_present cleanup, fix requireloginbeforeload=1 offline modal",
+  "publishedAt": 1798205058
 }
