@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 260,
-  "versionName": "0.5.3-lab18",
-  "fileName": "simchao-lab-0.5.3-lab18-b260.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab18-b260.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b260/simchao-lab-0.5.3-lab18-b260.apk",
-  "sizeBytes": 73952429,
-  "sha256": "db8c380af00505b0a723f5850ae1f1f6e3592f56caeebb31d0429350b6d72f73",
+  "versionCode": 261,
+  "versionName": "0.5.3-lab19",
+  "fileName": "simchao-lab-0.5.3-lab19-b261.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab19-b261.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b261/simchao-lab-0.5.3-lab19-b261.apk",
+  "sizeBytes": 73960621,
+  "sha256": "861988620805cc30353db8c7977914125aa8ed1efa1e4f4a82ca89146b91f227",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "P11 Waves 1-5: приватность P2P/логов + hedging медленных пиров + авто-докачка Wi-Fi<->LTE; тач/Build-отмена/очередь; битово-точные A* Open-List + Mono MINT Leaf AOT/нативные фреймы + живой Full-PGO (hot). На Pixel 9 Pro (Тест042, 3x matched 16w): 13.50 -> 18.20-18.50 FPS (+35-37%), CPU 64.16 -> 46.69-48.48 мс, 0 xruns/крашей.",
-  "publishedAt": 1798221248
+  "notes": "P12 Waves 1-6: нативные ARM64-ускорители (RB-tree, Mono meta/vt/CRT, Boehm GC_mark_from CLZ + 32-entry hdr_cache, 2D poly/seg без FMA), MINT Fast-Dispatch Loop (95 опкодов, 1.57B итераций в PGO) + Leaf AOT v2 + свежий Full-PGO (30 724 ф-ции); управление нового поколения (плавная 2-пальцевая камера с инерцией и наклоном, 3-пальцевые этажи, Smart Touch world/UI/списки с 1-кадровым IWindowManager hit-test, палитра Build/Buy + Ctrl/Alt + Preview-Then-Confirm, курсор геймпада, скраббер часов, микро-подсказки, системная IME). На Pixel 9 Pro (Тест042, чистый 3x matched 16w): 18.35 -> 21.43 FPS med (+16.8%), CPU med 47.59 -> 42.67 мс (-10.3%), CPU avg 53.00 -> 42.95 мс (-19.0%), cadence_max -21.7%, 0 xruns/крашей.",
+  "publishedAt": 1798234375
 }
