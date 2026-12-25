@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 262,
-  "versionName": "0.5.3-lab20",
-  "fileName": "simchao-lab-0.5.3-lab20-b262.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab20-b262.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b262/simchao-lab-0.5.3-lab20-b262.apk",
-  "sizeBytes": 73972909,
-  "sha256": "64c2dc161bc540a7c6e6f28335441f46683a8520c36e6d72a95808860a387472",
+  "versionCode": 263,
+  "versionName": "0.5.3-lab21",
+  "fileName": "simchao-lab-0.5.3-lab21-b263.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab21-b263.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b263/simchao-lab-0.5.3-lab21-b263.apk",
+  "sizeBytes": 73977005,
+  "sha256": "931585f3202a7b9e0859b1c4cc3fb6f8628d32c604152b812b1ec257999a2784",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "P13: превью модов (RefPack PNG, 3D-иконки игры, DDS-фолбэк, авто-докачка для установленных), русский паспорт «Где искать в CAS» + поиск по слотам/полу/возрасту, предпросмотр перед удалением и в подробностях, 5 проверок видимости в CAS до входа в игру (меши VPXY, глубина >5, скрытые, EP08, Default Replacement), обновлённый Бутик v2 (505/506 фото + зум по тапу + русские подписи CAS).",
-  "publishedAt": 1798239429
+  "notes": "Автозакрытие игры после окончания авто-теста (экономия батареи и охлаждение), надёжный авто-возврат исходных настроек графики после A/B тестов и защита ручной игры.",
+  "publishedAt": 1798242997
 }
