@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 265,
-  "versionName": "0.5.3-lab23",
-  "fileName": "simchao-lab-0.5.3-lab23-b265.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab23-b265.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b265/simchao-lab-0.5.3-lab23-b265.apk",
-  "sizeBytes": 73260582,
-  "sha256": "623c2b0813f2e52626bc269acd1ad4d328f08e9fc9ef1171aa4741ddd37bb16b",
+  "versionCode": 266,
+  "versionName": "0.5.3-lab24",
+  "fileName": "simchao-lab-0.5.3-lab24-b266.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab24-b266.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b266/simchao-lab-0.5.3-lab24-b266.apk",
+  "sizeBytes": 73264678,
+  "sha256": "24b9b9eb96c0c97db55b227a6e3393de460627fb9b602195d23cf6daaa7058a7",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Автовыбор Vulkan + 75% масштаба для Unisoc/Mali-G57 и бюджетных GPU (убирает вылеты по памяти в GLES), исправлены ложные краш-репорты SIGNALED(9) при штатном выходе и автозакрытии тестов.",
-  "publishedAt": 1798250886
+  "notes": "Исправлена ошибка обновления «APK signing certificate mismatch» на Android 13 (комбинированные флаги + прямое чтение сертификата из APK Sig Block v3/v2), сохранение установки после выдачи разрешения «Неизвестные источники» и показ прогресса во вкладке «Система».",
+  "publishedAt": 1798252219
 }
