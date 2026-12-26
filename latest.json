@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 271,
-  "versionName": "0.5.3-lab29",
-  "fileName": "simchao-lab-0.5.3-lab29-b271.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab29-b271.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b271/simchao-lab-0.5.3-lab29-b271.apk",
-  "sizeBytes": 74038822,
-  "sha256": "4d5bb53d0bcccd7decf829460843c841eee8418bdb709076014d988ec90fc118",
-  "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Экономия ОЗУ на 6–8 ГБ устройствах (адаптивный кэш текстур), ускорение каталогов CAS и Строительства/Покупки без лишнего нагрева в игре, WorldTune v2 (мягкие лимиты туристов/папарацци + опциональный «Эко-режим города» в настройках Игры), ночная уборка зависших джигов, защита резервных копий и раннее предупреждение до Ошибки 12.",
-  "publishedAt": 1798288535
+  "versionCode": 272,
+  "versionName": "0.5.3-lab30",
+  "fileName": "simchao-lab-0.5.3-lab30-b272.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab30-b272.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b272/simchao-lab-0.5.3-lab30-b272.apk",
+  "sizeBytes": 74063398,
+  "sha256": "42cb2a38109a747e4896ca9ae2dec8858910912805e8bc62e0e2be5c5a1c6c35",
+  "signingCertSha256": "",
+  "notes": "Волны A+P16+P17: безопасный DXT-спилл (-150..181 МБ ОЗУ без потерь качества), плавный переход 2-пальцевого наклона в орбиту + защита от случайных кликов после меню + торможение инерции камеры тапом, помощник защиты от закрытия в фоне (OEM), расширенная очистка кэша, безопасный Save Cleaner (.nhd) с проверкой и резервной копией, обратимое объединение CC-модов в 1 нажатие.",
+  "publishedAt": 1798299504
 }
