@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 268,
-  "versionName": "0.5.3-lab26",
-  "fileName": "simchao-lab-0.5.3-lab26-b268.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab26-b268.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b268/simchao-lab-0.5.3-lab26-b268.apk",
-  "sizeBytes": 74006054,
-  "sha256": "ee07ddf38ee73a388230490028ada4224ff24628ae5d06c9c2994f97cf9ee5d2",
+  "versionCode": 269,
+  "versionName": "0.5.3-lab27",
+  "fileName": "simchao-lab-0.5.3-lab27-b269.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab27-b269.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b269/simchao-lab-0.5.3-lab27-b269.apk",
+  "sizeBytes": 74014246,
+  "sha256": "82cba17ca82657e792e6548d2e98ba833325a81dca59f4aa211d5b8db190c97e",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Lab 0.5.3-lab26 (#268, включает всё из #267): 1) Лёгкий наклон камеры 2 пальцами на планшетах и телефонах (до 160dp и естественный угол кисти до 45°, в Умном таче вне Стройки до 210dp); 2) Более светлая и естественная яркость (гамма 0.58 → 0.78, без пересветов); 3) Понятные подсказки в CAS и игре («проведите пальцем по симу ←→, чтобы покрутить его»); 4) Мягкий потолок 45 FPS в CAS для снижения нагрева без потери быстрого отклика.",
-  "publishedAt": 1798258666
+  "notes": "Крупнее Auto-интерфейс на планшетах (+22% к кнопкам без потери чёткости 3D), антифриз Исла Парадисо в World Guard, защита наклона камеры 2 пальцами и очереди отпускания кнопок, честный янтарный индикатор фризов в HUD, единые подробные потоковые логи с защитой секретов во всех кнопках отправки и просмотрщике.",
+  "publishedAt": 1798264951
 }
