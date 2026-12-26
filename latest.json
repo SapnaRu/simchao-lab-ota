@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 270,
-  "versionName": "0.5.3-lab28",
-  "fileName": "simchao-lab-0.5.3-lab28-b270.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab28-b270.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b270/simchao-lab-0.5.3-lab28-b270.apk",
-  "sizeBytes": 74022438,
-  "sha256": "ebbd7fffa07567b8bd96754e170d6f8fcc393184cd8eb7320e8e7b61ddd88f73",
+  "versionCode": 271,
+  "versionName": "0.5.3-lab29",
+  "fileName": "simchao-lab-0.5.3-lab29-b271.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab29-b271.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b271/simchao-lab-0.5.3-lab29-b271.apk",
+  "sizeBytes": 74038822,
+  "sha256": "4d5bb53d0bcccd7decf829460843c841eee8418bdb709076014d988ec90fc118",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Исла Парадисо без минутных фризов (лимит поиска пути 2с + фикс океанского маршрута + WorldTune против NPC-хаусботов + исправленный сброс застрявших симов по 64-бит ID); плавный звук и меньше просадок/ожиданий потоков на Kirin и Snapdragon; точный наклон камеры 2 пальцами без случайного зума и более быстрые нажатия по меню; живой индикатор «Сохранение…» и 120 Гц пейсинг.",
-  "publishedAt": 1798277912
+  "notes": "Экономия ОЗУ на 6–8 ГБ устройствах (адаптивный кэш текстур), ускорение каталогов CAS и Строительства/Покупки без лишнего нагрева в игре, WorldTune v2 (мягкие лимиты туристов/папарацци + опциональный «Эко-режим города» в настройках Игры), ночная уборка зависших джигов, защита резервных копий и раннее предупреждение до Ошибки 12.",
+  "publishedAt": 1798288535
 }
