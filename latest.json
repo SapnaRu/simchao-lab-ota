@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 267,
-  "versionName": "0.5.3-lab25",
-  "fileName": "simchao-lab-0.5.3-lab25-b267.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab25-b267.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b267/simchao-lab-0.5.3-lab25-b267.apk",
-  "sizeBytes": 74001958,
-  "sha256": "553e039e4adbb903f85654fefef35dba5db0e4fa525796e36b2f2b915be1fcaf",
+  "versionCode": 268,
+  "versionName": "0.5.3-lab26",
+  "fileName": "simchao-lab-0.5.3-lab26-b268.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab26-b268.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b268/simchao-lab-0.5.3-lab26-b268.apk",
+  "sizeBytes": 74006054,
+  "sha256": "ee07ddf38ee73a388230490028ada4224ff24628ae5d06c9c2994f97cf9ee5d2",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Lab 0.5.3-lab25 (#267): 1) Внутридомовой поворот камеры двумя пальцами (упор 1 пальцем, выход из панорамы в поворот на 60-240 Гц, безопасная привязка вне HUD-панелей); 2) Авто-разделение гибридных домов Lot+CC (.Sims3Pack/.package) на Library + Mods/Packages/_CC.package и авто-склейка CC-наборов; 3) Лимит ZIP-архивов расширен до 2 ГБ с защитой свободного места и zip-бомб; 4) Глубокий сканер требуемых дополнений (EP/SP) у домов с мгновенным предупреждением после установки; 5) Ускорение чтения модов и библиотеки при размещении/повороте домов (readcache 128 КБ + кэширование существующих .package в Mods/Library/DCCache).",
-  "publishedAt": 1798257187
+  "notes": "Lab 0.5.3-lab26 (#268, включает всё из #267): 1) Лёгкий наклон камеры 2 пальцами на планшетах и телефонах (до 160dp и естественный угол кисти до 45°, в Умном таче вне Стройки до 210dp); 2) Более светлая и естественная яркость (гамма 0.58 → 0.78, без пересветов); 3) Понятные подсказки в CAS и игре («проведите пальцем по симу ←→, чтобы покрутить его»); 4) Мягкий потолок 45 FPS в CAS для снижения нагрева без потери быстрого отклика.",
+  "publishedAt": 1798258666
 }
