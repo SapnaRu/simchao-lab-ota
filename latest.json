@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 263,
-  "versionName": "0.5.3-lab21",
-  "fileName": "simchao-lab-0.5.3-lab21-b263.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab21-b263.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b263/simchao-lab-0.5.3-lab21-b263.apk",
-  "sizeBytes": 73977005,
-  "sha256": "931585f3202a7b9e0859b1c4cc3fb6f8628d32c604152b812b1ec257999a2784",
-  "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Автозакрытие игры после окончания авто-теста (экономия батареи и охлаждение), надёжный авто-возврат исходных настроек графики после A/B тестов и защита ручной игры.",
-  "publishedAt": 1798242997
+  "versionCode": 264,
+  "versionName": "0.5.3-lab22",
+  "fileName": "simchao-lab-0.5.3-lab22-b264.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab22-b264.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b264/simchao-lab-0.5.3-lab22-b264.apk",
+  "sizeBytes": 73993766,
+  "sha256": "7b699363aaaeba879ff85a93488e351fc22fc1370588f5b13c48cdf8bbf23719",
+  "signingCertSha256": "",
+  "notes": "Полный редизайн лаунчера: вкладка Настройки с 4 подвкладками (Графика/Управление/Звук/Игра), компактный автотест, гармошка тонкой графики, исправление пост-фильтров FSR/FXAA, плавный ползунок скорости камеры, единый тёмный стиль, векторные иконки и понятные русские тексты.",
+  "publishedAt": 1798248890
 }
