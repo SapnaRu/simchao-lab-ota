@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 266,
-  "versionName": "0.5.3-lab24",
-  "fileName": "simchao-lab-0.5.3-lab24-b266.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab24-b266.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b266/simchao-lab-0.5.3-lab24-b266.apk",
-  "sizeBytes": 73264678,
-  "sha256": "24b9b9eb96c0c97db55b227a6e3393de460627fb9b602195d23cf6daaa7058a7",
+  "versionCode": 267,
+  "versionName": "0.5.3-lab25",
+  "fileName": "simchao-lab-0.5.3-lab25-b267.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab25-b267.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b267/simchao-lab-0.5.3-lab25-b267.apk",
+  "sizeBytes": 74001958,
+  "sha256": "553e039e4adbb903f85654fefef35dba5db0e4fa525796e36b2f2b915be1fcaf",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Исправлена ошибка обновления «APK signing certificate mismatch» на Android 13 (комбинированные флаги + прямое чтение сертификата из APK Sig Block v3/v2), сохранение установки после выдачи разрешения «Неизвестные источники» и показ прогресса во вкладке «Система».",
-  "publishedAt": 1798252219
+  "notes": "Lab 0.5.3-lab25 (#267): 1) Внутридомовой поворот камеры двумя пальцами (упор 1 пальцем, выход из панорамы в поворот на 60-240 Гц, безопасная привязка вне HUD-панелей); 2) Авто-разделение гибридных домов Lot+CC (.Sims3Pack/.package) на Library + Mods/Packages/_CC.package и авто-склейка CC-наборов; 3) Лимит ZIP-архивов расширен до 2 ГБ с защитой свободного места и zip-бомб; 4) Глубокий сканер требуемых дополнений (EP/SP) у домов с мгновенным предупреждением после установки; 5) Ускорение чтения модов и библиотеки при размещении/повороте домов (readcache 128 КБ + кэширование существующих .package в Mods/Library/DCCache).",
+  "publishedAt": 1798257187
 }
