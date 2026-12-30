@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 463,
-  "versionName": "0.6-lab207",
-  "fileName": "simchao-lab-0.6-lab207-b463.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.6-lab207-b463.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b463/simchao-lab-0.6-lab207-b463.apk",
-  "sizeBytes": 74100339,
-  "sha256": "d75b3bf64006150ed50a0a0f84d6b95b0083ee98eb11be54930278992f3397dd",
+  "versionCode": 466,
+  "versionName": "0.6-lab208",
+  "fileName": "simchao-lab-0.6-lab208-b466.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.6-lab208-b466.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b466/simchao-lab-0.6-lab208-b466.apk",
+  "sizeBytes": 74120819,
+  "sha256": "4db4bf677d90464f334fbcc36a180c19adc1f6277b4c86b0cf30e852603dbc80",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "P20: 60-секундный чёрный ящик (flight_recorder.jsonl), независимый сторож зависаний с автоклассификацией причины (GPU, маршруты, звук, память, ввод), надёжный повтор отправки краш-отчётов и пассивные счётчики Vulkan/GLES/AAudio.",
-  "publishedAt": 1798607295
+  "notes": "Волна 1+2 P2P: разгрузка Евы до 0 потоков при быстром P2P, прямая запись в .part без временных копий, единый тумблер Доброго соседства (тихая раздача в игре на 8+ ГБ и ночная раздача на зарядке по Wi-Fi), автопоиск по локальному Wi-Fi, IPv6, динамическое UDP-окно 2-6, живое включение P2P во время загрузки и встроенный STUN на Еве.",
+  "publishedAt": 1798630439
 }
