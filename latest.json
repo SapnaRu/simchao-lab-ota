@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 273,
-  "versionName": "0.5.3-lab31",
-  "fileName": "simchao-lab-0.5.3-lab31-b273.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.5.3-lab31-b273.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b273/simchao-lab-0.5.3-lab31-b273.apk",
-  "sizeBytes": 74096166,
-  "sha256": "f2b882c24d3dd9d95a5c3e75993147bf5b41cb605f928a5850e36a5f420f1f8f",
+  "versionCode": 463,
+  "versionName": "0.6-lab207",
+  "fileName": "simchao-lab-0.6-lab207-b463.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.6-lab207-b463.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b463/simchao-lab-0.6-lab207-b463.apk",
+  "sizeBytes": 74100339,
+  "sha256": "d75b3bf64006150ed50a0a0f84d6b95b0083ee98eb11be54930278992f3397dd",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Lab #273 (0.5.3-lab31): единые оси камеры + защита от двойной инверсии с Options.ini, фикс 3 багов Умного тача и поддержка стилуса, боковая панель этажей/стен/сима в LIVE и подписанные инструменты + Продать в Стройке, фикс кнопки меню в MENU, понятный русский и синхронизация настроек Лаунчер=Игра, +35-85% FPS на Mali Tier-0 (1-проходный FXAA, потолок FSR 1080p, пропуск фильтров в 2D меню, Mali Vulkan TBDR, защита таймера Maleoon 920, починка автопилота t5/t6).",
-  "publishedAt": 1798312286
+  "notes": "P20: 60-секундный чёрный ящик (flight_recorder.jsonl), независимый сторож зависаний с автоклассификацией причины (GPU, маршруты, звук, память, ввод), надёжный повтор отправки краш-отчётов и пассивные счётчики Vulkan/GLES/AAudio.",
+  "publishedAt": 1798607295
 }
