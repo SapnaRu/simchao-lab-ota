@@ -1,13 +1,13 @@
 {
   "packageName": "org.sims3.port.lab",
-  "versionCode": 466,
-  "versionName": "0.6-lab208",
-  "fileName": "simchao-lab-0.6-lab208-b466.apk",
-  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.6-lab208-b466.apk",
-  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b466/simchao-lab-0.6-lab208-b466.apk",
-  "sizeBytes": 74120819,
-  "sha256": "4db4bf677d90464f334fbcc36a180c19adc1f6277b4c86b0cf30e852603dbc80",
+  "versionCode": 486,
+  "versionName": "0.7-lab4",
+  "fileName": "simchao-lab-0.7-lab4-b486.apk",
+  "apkPath": "/s3lab/v1/ota/apk/simchao-lab-0.7-lab4-b486.apk",
+  "mirrorUrl": "https://github.com/SapnaRu/simchao-lab-ota/releases/download/b486/simchao-lab-0.7-lab4-b486.apk",
+  "sizeBytes": 77487951,
+  "sha256": "f2fa99de5708dee73b7b8a89fcf448771e70cd21059ee5e50aeab4f5a620ef96",
   "signingCertSha256": "c605aa9ae28ac2ea8468187f12403736dea1cf8ccabe51ff500882d414a02bb0",
-  "notes": "Волна 1+2 P2P: разгрузка Евы до 0 потоков при быстром P2P, прямая запись в .part без временных копий, единый тумблер Доброго соседства (тихая раздача в игре на 8+ ГБ и ночная раздача на зарядке по Wi-Fi), автопоиск по локальному Wi-Fi, IPv6, динамическое UDP-окно 2-6, живое включение P2P во время загрузки и встроенный STUN на Еве.",
-  "publishedAt": 1798630439
+  "notes": "Сборка 0.7-lab4 (#486) — все 4 блока Simchao 0.7:\n• 10 языков лаунчера (RU, EN, UK, ES, PT-BR, DE, FR, PL, IT, TR) + все 21 официальный язык The Sims 3 в игре (включая защиту шрифтов для греческого и таблицы CP1250/CP1253).\n• Ускорение загрузки города при лимите 30 FPS: во время загрузки ограничение кадров временно снимается и сразу возвращается в игре.\n• Сохранение выбранного рендерера при возврате из недавних, обновлённый самотест графики v2 (проверка sRGB-семплеров), честная диагностика и защита от штормов маршрутов.\n• Чёткий автоинтерфейс на планшетах (Авто-FXAA отключён при 100%).\n• Цифровая печать подлинности APK (защита от подделок) и подсказка ускорения редактора персонажей (CAS) на слабых процессорах при большом числе дополнений.",
+  "publishedAt": 1798889764
 }
